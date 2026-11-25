@@ -1,0 +1,21 @@
+keystone/schemas/DataSourceBlock.ts
+  s_46678d1aacc7e8::t_8431f81b68be64 103-107
+keystone/scripts/seed-data-source-blocks.js
+  s_46678d1aacc7e8::t_96706dca9230b5 10-12,35-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3ea3025e33419444f735ac8e5a58ea331ac0e3a3",
+  "prompts": {},
+  "sessions": {
+    "s_46678d1aacc7e8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1b26839d-e866-4522-97cc-a4fcc179e43c",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
