@@ -1,0 +1,53 @@
+frontend/components/Builder/Project/Builder/DataSources/Panel.js
+  s_f8f3096b5463c4::t_cddd5192b50249 1-187
+frontend/components/Builder/Project/Builder/DataSources/TopBarButton.js
+  s_f8f3096b5463c4::t_2dc518a27ba4c4 3,7,10-11,14-16,18-26,28-30,33,39-41,46-74
+frontend/components/Builder/Project/DataJournal/Helpers/MonacoPythonEditor.js
+  s_b07c0606de3246::t_a206a6574ae99f 136-138,196
+frontend/components/Studies/Run/DataSources/CameraCanvas.js
+  s_b07c0606de3246::t_f0ec91131dd303 47
+frontend/components/Tasks/Run/runtimeBridge.test.js
+  s_b07c0606de3246::t_edfc649f8af159 4
+frontend/components/Tasks/Run/runtimeFrameConnection.js
+  s_b07c0606de3246::t_8ee2bbd7df5c02 9
+frontend/components/Visuals/Builder/Main.js
+  s_b07c0606de3246::t_c2019c6f3b34c5 5,55-56,300,336-340,342-359,361-364,366-384,388-389,391-392,421-423,425,431-434,436,671,706
+frontend/components/Visuals/Builder/Panels/Code.js
+  s_b07c0606de3246::t_7156f2bcd79cb4 23,119-136,141,299,301
+frontend/components/Visuals/Builder/textBinding.js
+  s_b07c0606de3246::t_e951ed85fe210b 1-101
+frontend/components/Visuals/New/Main.js
+  s_b07c0606de3246::t_0d5084ee057dea 18,22-30,65,94-97,102-116
+frontend/components/Visuals/Runtime/P5Frame.js
+  s_b07c0606de3246::t_8e267a7f7137ea 112
+frontend/components/Visuals/Runtime/parametersFile.js
+  s_b07c0606de3246::t_30730ec8cd9df4 13-17,208-210,275-277,387-388
+frontend/lib/runtime/mixedStudy.test.js
+  s_b07c0606de3246::t_9c69cd55787216 17
+frontend/locales/en-us/builder.json
+  s_f8f3096b5463c4::t_de450f7734eef9 1335,1337,1366-1371
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8909c4b591f5fb07ff78c86b1cbe99b9ae5f0e08",
+  "prompts": {},
+  "sessions": {
+    "s_b07c0606de3246": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "79a7c507-a079-47b3-b9ef-142e025055bb",
+        "model": "unknown"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    },
+    "s_f8f3096b5463c4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc475889-4e36-43af-96d5-dd04eb708e82",
+        "model": "unknown"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
