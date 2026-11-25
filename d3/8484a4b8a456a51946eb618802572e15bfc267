@@ -1,0 +1,25 @@
+keystone/collab-server.js
+  s_b07c0606de3246::t_da796bfedd026e 36,181-183,200,202
+keystone/collab/visualFiles.js
+  s_b07c0606de3246::t_ca2449807154d4 1-154
+keystone/schemas/YQVisualDataSource.ts
+  s_b07c0606de3246::t_f9b224a5feaadc 58-59
+keystone/scripts/migrate-visual-files.js
+  s_b07c0606de3246::t_02fce3b223cb83 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d38484a4b8a456a51946eb618802572e15bfc267",
+  "prompts": {},
+  "sessions": {
+    "s_b07c0606de3246": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "79a7c507-a079-47b3-b9ef-142e025055bb",
+        "model": "unknown"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
