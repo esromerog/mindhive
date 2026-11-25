@@ -1,0 +1,126 @@
+README.md
+  h_19bb0876386cb1 37-40
+frontend/components/Builder/Component/Parameters/Main.js
+  h_19bb0876386cb1 8,24-28,113
+frontend/components/Builder/Component/Parameters/Types/Page.js
+  h_19bb0876386cb1 22-28,226,250,525-526
+frontend/components/Builder/Component/Parameters/Types/SurveyBuilder.js
+  h_19bb0876386cb1 128,258
+frontend/components/Builder/Project/DataJournal/DataLoader/useDatasourceData.js
+  h_19bb0876386cb1 238-245
+frontend/components/Builder/Project/DataJournal/Datasets/Add/DatasetForm.js
+  h_19bb0876386cb1 661,690-697
+frontend/components/Builder/Project/DataJournal/Datasets/AddDataset.js
+  h_19bb0876386cb1 19,41-42
+frontend/components/Builder/Project/DataJournal/Datasets/AttachToJournalModal.js
+  h_19bb0876386cb1 1-6,11-16,18-30,32,34-57,59-61,63-94,96-100,103-109,112-114,118-156,160-190,194-202,205-213,217-219,221-227,232-240,242-276,278-286
+frontend/components/Builder/Project/DataJournal/Datasets/CollaboratorPicker.js
+  h_19bb0876386cb1 4,7-18,20-26,29-35,38-49,51-57,59,62-73,75-105,108-167,169-170
+frontend/components/Builder/Project/DataJournal/Datasets/DatasetCard.js
+  h_19bb0876386cb1 16,202-248,413-431
+frontend/components/Builder/Project/DataJournal/Datasets/EditDataset.js
+  h_19bb0876386cb1 8,21-27,50-56,59,99-102,133,216-231
+frontend/components/Builder/Project/DataJournal/Datasets/Main.js
+  h_19bb0876386cb1 27,90-91,140-141,206-208,235-260,273,275-280,307-310
+frontend/components/Builder/Project/DataJournal/Datasets/View/Main.js
+  h_19bb0876386cb1 22-26,29,35-36,57-58,80-82,117-125,176-188,190-192,194,235-238,240-251,253-256,259-263,302-308,312-315
+frontend/components/Builder/Project/DataJournal/Datasets/View/Menu.js
+  h_19bb0876386cb1 148-149,153-156,348,357-362,371-393,405,407,411-413,417,501-513
+frontend/components/Builder/Project/DataJournal/Datasets/View/Menu/UpdateDatasource.js
+  h_19bb0876386cb1 2,9,13-15,31-42,44,56-58,66-67,77-81,108,136-145,147-157,170,216-219,221,232-243,250,264,267-268,270-276,279-280,294-321,326-328
+frontend/components/Builder/Project/DataJournal/Datasets/View/Table.js
+  h_19bb0876386cb1 89-96,99
+frontend/components/Builder/Project/DataJournal/Helpers/JournalTemplateModal.js
+  h_19bb0876386cb1 14,119,165-166,168-172,328-330,358-369,374
+frontend/components/Builder/Project/DataJournal/Journals.js
+  h_19bb0876386cb1 38-40,42-47,49-50
+frontend/components/Builder/Project/Navigation/ConnectFacepile.js
+  h_19bb0876386cb1 182-183,196-197,202,229,258-278
+frontend/components/Builder/Project/Navigation/Main.js
+  h_19bb0876386cb1 8,278-279,281-282,284,286-287,289,294,296,298,311-314,318-319
+frontend/components/Builder/Project/ProjectBoard/Board/Builder/AddCollaboratorModal.js
+  h_19bb0876386cb1 12-15,21-26,32-35,64-67,122,188-201,204-205,255,264,425-435
+frontend/components/Builder/Project/ProjectBoard/Board/Builder/Header.js
+  h_19bb0876386cb1 18,46,277-281
+frontend/components/Builder/shared/StudyBoardLinks/Modal.js
+  h_19bb0876386cb1 1-26
+frontend/components/Builder/shared/StudyBoardLinks/Panel.js
+  h_19bb0876386cb1 1,3,6-14,16-38,40-61,63-69,71-81,84-87,89-94,96-100,102-237,240-574,576-613,616-646,648-752,754-783,785-796,799-826,829-1097
+frontend/components/Builder/shared/StudyBoardLinks/PeopleButton.js
+  h_19bb0876386cb1 1,5-6,9-12,14-21,23-28,33-40,42-46,49-52,54-61,63-75
+frontend/components/Builder/shared/StudyBoardLinks/SummaryRow.js
+  h_19bb0876386cb1 1,4-5,7-12,14-21,23-24,26-42,44-46,48-57
+frontend/components/Builder/shared/StudyBoardLinks/queries.js
+  h_19bb0876386cb1 1,3-24,26-42,44-45,48,50,53,56-58,61,64,66,68,70,75,78-80,84-96,98-101,104-109,112-133,144,151,153-162,169-170,177-182,186,192,195-200,203-205
+frontend/components/Dashboard/TeacherClasses/ClassPage/Settings.js
+  h_19bb0876386cb1 53-59,103-104,124-129,252-276,603-608,1031-1073
+frontend/components/Dashboard/TeacherClasses/ClassPage/Studies.js
+  h_19bb0876386cb1 28,655-656,658-660
+frontend/components/Dashboard/TeacherClasses/ClassPage/StudiesTab/StudyCells.js
+  h_19bb0876386cb1 408-409
+frontend/components/Dashboard/UserPage/Main.js
+  h_19bb0876386cb1 5-6,40-47
+frontend/components/Labjs/Run/Wrapper.js
+  h_19bb0876386cb1 15-16
+frontend/components/Mutations/MediaAsset.js
+  h_19bb0876386cb1 148-150,181-195
+frontend/components/Queries/Datasource.js
+  h_19bb0876386cb1 28-29,122,136-144
+frontend/components/Studies/Bank/Options/Links.js
+  h_19bb0876386cb1 2,9-14,93-95,118-130,201,204,206-209,211-216,218,222-223,225-228,231,233,238-241,244-248,251-255,260-266,268,270-275,277-279,284-285,287-289
+frontend/components/Studies/Bank/StudyOptions.js
+  h_19bb0876386cb1 1,8-10,37-40,46-52,55-58,61,63,101-105,113-123,164-173
+frontend/lib/api/graphql.ts
+  h_19bb0876386cb1 73-78
+frontend/lib/dataJournalDatasources.js
+  h_19bb0876386cb1 155-156,262-263,337-368,380,384,387-388,390-392
+frontend/lib/studyBoardLinks.js
+  h_19bb0876386cb1 1-260
+frontend/locales/en-us/builder.json
+  h_19bb0876386cb1 447-448,508,544-545,548-550,632-633,664-682,1100-1101,1322-1334,3271-3312
+frontend/locales/en-us/classes.json
+  h_19bb0876386cb1 2598-2600,2681-2688
+frontend/locales/en-us/common.json
+  h_19bb0876386cb1 552-554
+frontend/pages/api/journal-data.ts
+  h_19bb0876386cb1 8-11,17-39,89-102
+keystone/access.ts
+  h_19bb0876386cb1 517-563
+keystone/lib/datasourceAccess.js
+  h_19bb0876386cb1 11-13,21-22,49-52,54-70
+keystone/lib/datasourceAccess.test.js
+  h_19bb0876386cb1 76-77,147-177
+keystone/lib/datasourceFiles.js
+  h_19bb0876386cb1 1-41
+keystone/lib/datasourceFiles.test.js
+  h_19bb0876386cb1 1-32
+keystone/lib/datasourceTeam.ts
+  h_19bb0876386cb1 1-119
+keystone/migrations/20261122120000_datasource_shared_with_team/migration.sql
+  h_19bb0876386cb1 1-4
+keystone/migrations/20261122130000_datasource_is_copy/migration.sql
+  h_19bb0876386cb1 1-3
+keystone/migrations/20261122140000_media_asset_task/migration.sql
+  h_19bb0876386cb1 1-11
+keystone/mutations/dataFileAccess.ts
+  h_19bb0876386cb1 31-41,48,53-77,79-102,105-146,148-168,170
+keystone/mutations/index.ts
+  h_19bb0876386cb1 66,73,884-890,992-993
+keystone/schemas/Datasource.ts
+  h_19bb0876386cb1 10-18,20-26,61-62,83,88-170,210-214,276-279,282,288,292-294,298,303,324-340
+keystone/schemas/MediaAsset.ts
+  h_19bb0876386cb1 20,96,147,223-226,268-271
+keystone/schemas/Task.ts
+  h_19bb0876386cb1 160-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5a4999539673b84885e18e76607f8bbe3e3c8f22",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
