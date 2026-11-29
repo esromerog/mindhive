@@ -1,0 +1,50 @@
+frontend/components/Builder/Project/Builder/Flow/Collaborators.jsx
+  h_19bb0876386cb1 1,6-7,9,16-17,19,23,32-68
+frontend/components/Builder/Project/Builder/FlowEngine.js
+  h_19bb0876386cb1 3,16,36-47,163-221,234,253,259-260,834-848,974-985
+frontend/components/Builder/Project/Builder/Main.js
+  h_19bb0876386cb1 163-167
+frontend/components/Builder/Project/ProjectBoard/Board/Card/Main.js
+  h_19bb0876386cb1 208-210
+frontend/components/Builder/Project/ProjectBoard/Board/PDF/Main.js
+  h_19bb0876386cb1 8-11,220-222,278-280
+frontend/components/Builder/Project/ProjectBoard/Board/PDF/exportPDF.js
+  h_19bb0876386cb1 10-14,49-51,59,81-84
+frontend/components/Builder/shared/StudyBoardLinks/PeopleButton.js
+  h_19bb0876386cb1 6,59
+frontend/components/Dashboard/Review/Overview/Main.js
+  h_19bb0876386cb1 19,65,139-157
+frontend/components/Dashboard/Review/Overview/Studies/Card.js
+  h_19bb0876386cb1 12
+frontend/components/Global/Builder.js
+  h_19bb0876386cb1 11,29,31-34,36
+frontend/components/Projects/StudyConnector/Main.js
+  h_19bb0876386cb1 12,24,34-47,49,53-56,70-71,92,103,107-109,134-145
+frontend/components/Queries/Study.js
+  h_19bb0876386cb1 263-264,751-755
+frontend/components/Queries/User.js
+  h_19bb0876386cb1 165,171,190,196,213,219,236,242
+frontend/components/Studies/Landing/StudyPage.js
+  h_19bb0876386cb1 13,32-38,96-110
+frontend/components/Utils/cardVariants.js
+  h_19bb0876386cb1 2,46-47,62-64,97
+frontend/lib/cardPreviousEntries.js
+  h_19bb0876386cb1 2,6-7,17,19
+frontend/lib/milestoneStatus.js
+  h_19bb0876386cb1 29-59,62-64,68-80,116
+frontend/locales/en-us/builder.json
+  h_19bb0876386cb1 215-218,1915
+keystone/mutations/runtimeRuns.ts
+  h_19bb0876386cb1 199-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e770ad04d386a76835c4f37f4d65554ced722ba2",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
