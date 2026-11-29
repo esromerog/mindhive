@@ -1,0 +1,29 @@
+frontend/components/Visuals/Builder/Panels/ParameterDetail.js
+  s_4128ecb72620d9::t_94165e888da019 162,347-349,501-512,528-531,557-584
+frontend/components/Visuals/Builder/Panels/Parameters.js
+  s_4128ecb72620d9::t_8a9c35efc7baca 549-550,578,593,597-600,602-606
+frontend/components/Visuals/Helpers/bindings.js
+  s_4128ecb72620d9::t_065d7f1460aaa0 94,97-101,126-128,131-136,158,180,226-227,277-279,283,292,344-345
+frontend/components/Visuals/Runtime/buildSketchDocument.js
+  s_4128ecb72620d9::t_6122cb3eddfdb6 26
+frontend/locales/es-es/visuals.json
+  s_4128ecb72620d9::t_c2a76027ccaa38 101
+frontend/locales/fr-fr/visuals.json
+  s_4128ecb72620d9::t_864c227e6e10e9 101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fd7b27fbb4e07668652b08f83f99e4b37dcfeea2",
+  "prompts": {},
+  "sessions": {
+    "s_4128ecb72620d9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "65d282f8-af90-4a33-86ad-1bc71fabfec4",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
