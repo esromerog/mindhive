@@ -1,0 +1,20 @@
+frontend/components/Visuals/Runtime/buildSketchDocument.js
+  s_95271b79efa116::t_15eca84ac8fab6 65-67
+  s_95271b79efa116::t_ed784397dd489b 140-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fe318194844de794f17b0ac4e0236d7fb83f96f5",
+  "prompts": {},
+  "sessions": {
+    "s_95271b79efa116": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb5b2a08-3b19-46dd-b7fc-7a35cc3dfa10",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
