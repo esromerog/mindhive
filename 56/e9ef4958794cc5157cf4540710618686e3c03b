@@ -1,0 +1,29 @@
+frontend/next.config.js
+  s_e9a391457cf864::t_9f2a626c570dbb 187-191
+frontend/lib/faceApiSwcFixLoader.js
+  s_e9a391457cf864::t_639c4d40b9bd69 1-20
+frontend/components/Visuals/Runtime/buildSketchDocument.js
+  s_e9a391457cf864::t_831459fc9597de 234,236-238,240-265
+  h_19bb0876386cb1 235,239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "56e9ef4958794cc5157cf4540710618686e3c03b",
+  "prompts": {},
+  "humans": {
+    "h_19bb0876386cb1": {
+      "author": "esromerog <esromerog@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_e9a391457cf864": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ea972419-ad36-4a28-9316-2de523cb8fad",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "esromerog <esromerog@gmail.com>"
+    }
+  }
+}
